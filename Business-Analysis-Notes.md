@@ -92,6 +92,52 @@ the reason and background for which the organization is pursuing new business or
 * Defining the range of business activities included in the business domain concerned. The scope can be defined in terms of divisions in the organization and external entities that relate directly to the business activities, or functions to be performed by the business activities. It is helpful to show environmental entities that are outside of the scope;
 * Describing the scope of the system being developed or changed. The description includes assumptions on which business activities are supported by the system
 
+## An Introduction to Business Analysis and the Business Analyst Process Framework
+
+https://www.bridging-the-gap.com/business-analysis-process/
+
+### Step 1- Get Oriented
+To get oriented will ensure you are not only moving quickly but also able to be an effective and confident contributor on the project.
+
+Your key responsibilities in this step include:
+
+		a. Clarifying your role as the business analyst so that you are sure to create deliverables that meet stakeholder needs.
+		b. Determining the primary stakeholders to engage in defining the project’s business objectives and scope, as well as any subject matter experts, to be consulted early in the project
+		c. Understanding the project history so that you don’t inadvertently repeat work that’s already been done or rehash previously made decisions.
+		d. Understanding the existing systems and business processes so you have a reasonably clear picture of the current state that needs to change.
+
+### Step 2 – Discover the Primary Business Objectives
+
+ Uncovering and getting agreement on the business needs early in a project and before scope is defined is the quickest path forward to a successful project.
+
+Your key responsibilities in this step include:
+
+		a. Discovering expectations from your primary stakeholders – essentially discovering the “why” behind the project
+		b. Reconciling conflicting expectations so that the business community begins the project with a shared understanding of the business objectives and are not unique to one person’s perspective.
+		c. Ensuring the business objectives are clear and actionable to provide the project team with momentum and context while defining scope and, later on, the detailed requirements
+
+### Step 3 – Define Scope
+
+Scope makes the business needs tangible in such a way that multiple project team participants can envision their contribution to the project and the implementation. 
+
+Your key responsibilities in this step include:
+
+		a. Defining a solution approach to determine the nature and extent of technology and business process changes to be made as part of implementing the solution to the primary business objectives.
+		b. Drafting a scope statement and reviewing it with your key business and technology stakeholders until they are prepared to sign-off or buy-in to the document.
+Confirming the business case to ensure that it still makes sense for your organization to invest in the project.
+
+### Step 4 – Formulate Your Business Analysis Plan
+Your key responsibilities in this step include:
+
+		a. Choosing the most appropriate types of business analysis deliverables, given the project scope, project methodology, and other key aspects of the project context.
+		b. Defining the specific list of business analysis deliverables that will completely cover the scope of the project and identifying the stakeholders who will be part of the creation and validation of each deliverable.
+Identifying the timelines for completing the business analysis deliverables.
+
+
+
+
+
+
 
 
 
