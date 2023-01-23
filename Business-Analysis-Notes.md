@@ -133,7 +133,18 @@ Your key responsibilities in this step include:
 		b. Defining the specific list of business analysis deliverables that will completely cover the scope of the project and identifying the stakeholders who will be part of the creation and validation of each deliverable.
 Identifying the timelines for completing the business analysis deliverables.
 
+# My Business Analysis
 
+* Describe what you did to prepare to create the BRS.
+* *  To prepare a BRS I would first examine the company’s vision and mission statement to make sure the project aligns with their goals and missions. 
+* * I would continually gather and document any new document and requirements that are needed.
+* * I would then elicit any requirements from the stakeholders that are needed. I would do this with either zoom meeting, text messages, Microsoft forms, facebook groups, or any other ideal communication method that works for the stakeholder. 
+
+* Clearly describe your information literacy skills using terms from the Research / Information Literacy page.
+
+Information literacy is the ability to find  and source credible information from reliable sources that has undergone the process of research and revision. 
+
+"Information literacy is the set of integrated abilities encompassing the reflective discovery of information, the understanding of how information is produced and valued, and the use of information in creating new knowledge and participating ethically in communities of learning.
 
 
 
