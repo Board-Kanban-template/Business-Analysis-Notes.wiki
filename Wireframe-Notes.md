@@ -17,7 +17,7 @@ This wireframe is a mockup of what the profile screen will look like, with a nam
 
 
 ## Wireframe 4 - Logout
-
+This wireframe is a simple logout screen with a exit message.
 ![WIREFRAME 4](https://user-images.githubusercontent.com/54378636/218632148-95ef1a3e-7c56-46e2-856a-3e0416aede9c.jpg)
 
 
