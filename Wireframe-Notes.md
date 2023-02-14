@@ -1,5 +1,5 @@
 # Wireframes
-These wireframes are a high-level sketch and mockup of the potential design that the app might adopt. It also depicts the location of buttons, interfaces, and potential UI/UX components that we expect will be present in the final product. 
+These wireframes are a high-level sketch and mockup of the potential design that the app might adopt. It also depicts the location of buttons, interfaces, and potential UI/UX components that we expect will be present in the final product. These help us plan & document the early stages of requirements elicitation, and confirm the ideas defined by the customer. These also serve as a reference to use in the future, if a refocus is needed, design reminder, or basic inquiry to what it should feel like. 
 
 ## Wireframe 1 - Login
 ## Wireframe 2 - Home Page
