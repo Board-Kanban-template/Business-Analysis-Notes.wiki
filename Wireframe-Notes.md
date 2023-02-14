@@ -5,14 +5,20 @@ To create these diagrams, we scheduled a meeting with the customer, gathered bas
 
 ## Wireframe 1 - Login
 This wireframe shows the login page for the app. Once a user enters there username and password, we will verify it, and redirect them to the dashboard.
+![WIREFRAME 1](https://user-images.githubusercontent.com/54378636/218632066-00ed220a-e0be-4787-8876-c0b8d30dacb2.jpg)
 
 ## Wireframe 2 - Home Page
 This wireframe depicts what the homepage will look like. From a sidebar navigation, visual data displays, and information toggles to filter down information for use.
+![WIREFRAME  2](https://user-images.githubusercontent.com/54378636/218632102-96f1a964-9562-4857-9f01-fdd95a1a77cd.jpg)
 
 ## Wireframe 3 - Profile
 This wireframe is a mockup of what the profile screen will look like, with a name & job title for quick reference identifiers.
+![WIREFRAME 3](https://user-images.githubusercontent.com/54378636/218632127-0b41b361-d556-46d5-b74a-f672cb2b3824.jpg)
+
 
 ## Wireframe 4 - Logout
+
+![WIREFRAME 4](https://user-images.githubusercontent.com/54378636/218632148-95ef1a3e-7c56-46e2-856a-3e0416aede9c.jpg)
 
 
 # Flowchart
