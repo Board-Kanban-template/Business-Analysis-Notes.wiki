@@ -1,7 +1,7 @@
 # Wireframes
 These wireframes are a high-level sketch and mockup of the potential design that the app might adopt. It also depicts the location of buttons, interfaces, and potential UI/UX components that we expect will be present in the final product. These help us plan & document the early stages of requirements elicitation, and confirm the ideas defined by the customer. These also serve as a reference to use in the future, if a refocus is needed, design reminder, or basic inquiry to what it should feel like.
 
-To create these diagrams, we scheduled a meeting with the customer, gathered basic requirements, and asked general open-ended questions about what they'd like to see inside the app, along with what information it should contain. Some of these questions resulted in basic sketches from the client, that we referenced when building a digital mockup. For the actual design software, we used [Figma].
+To create these diagrams, we scheduled a meeting with the customer, gathered basic requirements, and asked general open-ended questions about what they'd like to see inside the app, along with what information it should contain. Some of these questions resulted in basic sketches from the client, that we referenced when building a digital mockup. For the actual design software, we used Figma.
 
 ## Wireframe 1 - Login
 This wireframe shows the login page for the app. Once a user enters there username and password, we will verify it, and redirect them to the dashboard.
