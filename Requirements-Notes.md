@@ -21,6 +21,7 @@
 
 * To avoid confusion and ambiguity when constructing a requirement, it’s common practice to use the term “shall”  or  “must” for requirements that are mandatory. Non-requirements can use verbs such as “‘are’, ‘is’, and ‘was’”. Statements that “fact ” or a “ declaration of a purpose” should use the term “ will”. Requirements that are non-mandatory and more of a suggestion should use the term “may”. Furthermore, it is important to use negative requirements terms such as “shall not”, passive voice such as “it is required that”,  and “ terms such as ‘shall be able to’ ’”. 
 
+* Additionally, when constructing requirements constraints are used to restrict the design solution or implementation of system engineering process. Certain constraints include but are not limited to: “ laws of a particular county, available duration or budget, pre-existing technology platform, maintenance constrains or user or operator capabilities and limitations.”
 
 
 ## Characteristics of individual requirements
