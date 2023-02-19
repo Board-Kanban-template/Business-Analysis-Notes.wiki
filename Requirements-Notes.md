@@ -14,6 +14,15 @@
 
 
 ## Requirements Construct
+* The goal of constructing well formed requirements  is to be sure that one or more of the following assumptions are true. It is possessed by a system to solve a problem or address a stakeholder concern, it is met by measurable conditions, it is bounded by constraints, and it is defined by the performance or capabilities of a system and not the user/stakeholder. 
+* If requirements are constructed in natural language the statement should include  “ a verb, together with other elements necessary to adequately express the information content of the requirement.” The following can example of requirements syntax:
+ 
+![image](https://user-images.githubusercontent.com/54378636/219981446-75aaccc4-9333-4560-92de-6177d859e03c.png)
+
+* To avoid confusion and ambiguity when constructing a requirement, it’s common practice to use the term “shall”  or  “must” for requirements that are mandatory. Non-requirements can use verbs such as “‘are’, ‘is’, and ‘was’”. Statements that “fact ” or a “ declaration of a purpose” should use the term “ will”. Requirements that are non-mandatory and more of a suggestion should use the term “may”. Furthermore, it is important to use negative requirements terms such as “shall not”, passive voice such as “it is required that”,  and “ terms such as ‘shall be able to’ ’”. 
+
+
+
 ## Characteristics of individual requirements
 ## Requirements language criteria
 ## Requirements attributes
