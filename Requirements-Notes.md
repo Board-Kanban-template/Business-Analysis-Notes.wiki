@@ -8,6 +8,11 @@
 * Process Requirement -  a constraint on the development of the software (for example, “The software shall be developed using a RUP process”).
 
 ## Functional and Nonfunctional Requirements
+* Functional requirements describe the functions that the software is to execute; for example, formatting some text or modulating a signal.
+* Functional requirements can also be described as one for which a finite set of test steps can be written to validate its behavior. 
+* Nonfunctional requirements are the ones that act to constrain the solution. Nonfunctional requirements are sometimes known as constraints or quality requirements.
+
+
 ## Requirements Construct
 ## Characteristics of individual requirements
 ## Requirements language criteria
