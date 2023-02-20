@@ -29,6 +29,17 @@
 * Every stakeholder and system requirement is assumed to have certain characteristics that are: necessary, appropriate, unambiguous, complete, singular, feasible, verifiable, correct and conforming. If a characteristic is necessary it is defined to have an essential capability, characteristic, constraint and/or quality factor.  Requirements  that don’t have those defined characteristics  are assumed to have a deficiency capability.  An appropriate intent refers to the level of abstraction appropriate to the level of entity including unnecessary “ constrains on the architecture or design while allowing implementation independence to the extent possible.”  
 
 ## Requirements language criteria
+* The criteria involved with constructing well written requirements involve stating “what is needed, not how”. It’s best practice to avoid vague and general terms when constructing requirements as those requirements can allow for “multiple interpretations”. Examples of  terms to avoid include but are not limited to:
+1. “superlatives (such as 'best', 'most'); 
+2. subjective language (such as 'user friendly', 'easy to use', 'cost effective');
+3. vague pronouns (such as 'it', 'this', 'that'); 
+4. ambiguous terms such as adverbs and adjectives (such as 'almost always', 'significant', 'minimal') and ambiguous logical statements (such as ‘or’, ‘and/or’); NOTE 1 Consider multiple requirements when encountering terms such as ‘or’, ‘and’, or ‘and/or’.
+5. open-ended, non-verifiable terms (such as 'provide support', 'but not limited to', 'as a minimum'); comparative phrases (such as 'better than', 'higher quality');
+6. loopholes (such as 'if possible', 'as appropriate', 'as applicable'); 
+ terms that imply totality (such as ‘all’, ‘always’, ‘never’, and ‘every’);
+7. incomplete references (not specifying the reference with its date and version number; not specifying just the applicable parts of the reference to restrict verification work).” 
+
+
 ## Requirements attributes
 # Sample Requirement Statement
 ## Characteristics of this individual requirement
