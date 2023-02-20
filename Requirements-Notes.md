@@ -48,6 +48,16 @@
 # Sample Requirement Statement
  When a user attempts to login with a password that is not their current password, the system shall log the IP address, time, and date of the  attempt into the MySQL database.
 ## Characteristics of this individual requirement
+* Necessary: This requirement contains clearly defined constraints. 
+* Appropriate: This requirement contains an appropriate level of abstraction for the user.
+* Unambiguous: The requirement is stated simply and is easy to understand. 
+* Complete: this requirement describes the necessary capability and constraint without needing other factors 
+* Singular: This requirement states a single constraint for incorrect password.
+* Feasible: This requirement is able to be realized within the system. 
+* Verifiable: this requirement is worded in such a  way that it can easily be verified for customer satisfaction. 
+* Correct: The requirement is accurately for the what the web application can perform. 
+* Conforming: This requirement conforms to syntax templates from 29148-2018 5.2.4 Figure 1
+
 ## Requirements language criteria
 ## Requirements attributes
 **Identification:** _Login-Attempts_<br><br>
