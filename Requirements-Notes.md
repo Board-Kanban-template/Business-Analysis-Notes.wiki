@@ -59,6 +59,11 @@
 * Conforming: This requirement conforms to syntax templates from 29148-2018 5.2.4 Figure 1
 
 ## Requirements language criteria
+
+* This requirement states what is needed from the system and does not include design constraints or decision for it. The requirement doesn’t contain any vague or ambiguous terms that are impossible to verify or allow for multiple interpretations. Furthermore, the requirement does not contain  any superlatives, subjective language, vague pronouns, open-ended or non-verifiable terms. The requirement also does not contain any comparative phares, loopholes, terms that imply totality or incomplete references. 
+
+* The requirement states that the system shall log incorrect password attempts into a database but does not suggest a particular kind of database which could impose unnecessary constraints on the system design. Additionally, the requirement specifically states what is to be logged into the database to further avoid  ambiguity.
+
 ## Requirements attributes
 **Identification:** _Login-Attempts_<br><br>
 **Stakeholder Priority:** Priority: Medium (security-level requirement)<br><br>
