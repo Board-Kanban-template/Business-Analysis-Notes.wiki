@@ -46,8 +46,7 @@
 * The risk attribute fails to have a well-formed requirement which can also be inherited from a “parent requirement”. Furthermore, the rationale establishes the reason requirements are capture while difficulty provides “additional context in terms of requirements breadth and affordability”. The type attribute helps to group and categorize requirements for analysis. Examples of type requirements include functional, interface, and process requirements. 
 
 # Sample Requirement Statement
-When the user inputs an incorrect password, the system shall log the IP address, time, and date of the failed attempt into the MySQL database. 
-
+ When a user attempts to login with a password that is not their current password, the system shall log the IP address, time, and date of the  attempt into the MySQL database.
 ## Characteristics of this individual requirement
 ## Requirements language criteria
 ## Requirements attributes
