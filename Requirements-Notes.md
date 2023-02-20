@@ -50,6 +50,6 @@
 ## Characteristics of this individual requirement
 ## Requirements language criteria
 ## Requirements attributes
-**Identification:**<br>
-**Stakeholder Priority:**<br>
-**Type:** This requirement would be classified as a functional process requirement, as it describes the specifics of _how_ it will achieve a task, and _why_. It also describes the specific fields being tracked, and where they will be stored, making it a functional process requirement.<br>
+**Identification:**<br><br> _Login-Attempts_
+**Stakeholder Priority:**<br><br> Priority: Medium (security-level requirement)
+**Type:** This requirement would be classified as a functional process requirement, as it describes the specifics of _how_ it will achieve a task, and _why_. It also describes the specific fields being tracked, and where they will be stored, making it a functional process requirement.<br><br>
