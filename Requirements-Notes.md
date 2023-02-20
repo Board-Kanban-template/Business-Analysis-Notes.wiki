@@ -25,6 +25,9 @@
 
 
 ## Characteristics of individual requirements
+
+* Every stakeholder and system requirement is assumed to have certain characteristics that are: necessary, appropriate, unambiguous, complete, singular, feasible, verifiable, correct and conforming. If a characteristic is necessary it is defined to have an essential capability, characteristic, constraint and/or quality factor.  Requirements  that don’t have those defined characteristics  are assumed to have a deficiency capability.  An appropriate intent refers to the level of abstraction appropriate to the level of entity including unnecessary “ constrains on the architecture or design while allowing implementation independence to the extent possible.”  
+
 ## Requirements language criteria
 ## Requirements attributes
 # Sample Requirement Statement
