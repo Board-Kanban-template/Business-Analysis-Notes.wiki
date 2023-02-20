@@ -41,6 +41,10 @@
 
 
 ## Requirements attributes
+
+* Well-formed descriptive requirements should have certain attributes included to better aid in understanding and managing requirements. Such attributes include but are not limited to identification, version number, owner, stakeholder priority, risk, rationale, difficulty, and type. The identification helps ensure that each requirement is uniquely identified while the version number helps to ensure that “the correct version of the requirement is being implemented as well as to provide an indication of the volatility of the requirement”. The attribute owner is the person who maintains the requirement as well as the rights to “approves changes to the requirement”. Stakeholder priority establishes a hierarchy of requirements such as a “scale such as 1-5 or a simple scheme such as High, Medium or Low”.
+* The risk attribute fails to have a well-formed requirement which can also be inherited from a “parent requirement”. Furthermore, the rationale establishes the reason requirements are capture while difficulty provides “additional context in terms of requirements breadth and affordability”. The type attribute helps to group and categorize requirements for analysis. Examples of type requirements include functional, interface, and process requirements. 
+
 # Sample Requirement Statement
 ## Characteristics of this individual requirement
 ## Requirements language criteria
