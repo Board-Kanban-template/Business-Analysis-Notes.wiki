@@ -50,3 +50,6 @@
 ## Characteristics of this individual requirement
 ## Requirements language criteria
 ## Requirements attributes
+**Identification:** 
+**Stakeholder Priority:**
+**Type:** This requirement would be classified as a functional process requirement, as it describes the specifics of _how_ it will achieve a task, and _why_. It also describes the specific fields being tracked, and where they will be stored, making it a functional process requirement.
