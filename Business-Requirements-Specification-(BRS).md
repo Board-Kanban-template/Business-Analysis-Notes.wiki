@@ -17,6 +17,19 @@ Business purpose –  IMAG History & Science Center is a museum located in Fort 
 ## 1.3 Business Overview
 ## 1.4 Definitions
 ## 1.5 Major Stakeholders
+
+1. Users:
+* Aquatics caretaker -  The aquatics caretakers specialize in taking care of a variety of fresh water and saltwater animals.  Their specific roles include but is not limited to water testing. 
+* Animal Caretakers – The animal caretakers specific roles involve but is not limited to care for the animals and also cleaning cages. Occasionally animal caretakers may take on roles of an aquatic caretaker and may be expected to test for water quality. 
+* Volunteers – Volunteers may work in various positions and may help out with duties of caretakers. Volunteers may be expected to test water quality or input water quality information into the database. 
+* Customers – These users will view the Dashboard at the aquarium. These users should be viewing the dashboard in an informative and educational way. 
+2. Customer:
+* Managing Director – The managing director has oversight and fully authority over the commission and details of the software. The managing director may enter water quality information and should have fully authority to commission changes for the software as he/she deems necessary. 
+3. Regulators:
+* Florida Fish and wildlife ( FWC) – May request historical water quality information to verify proper care of aquatic animals 
+Software Engineers :
+* FGCU software engineering students – Commissioned to develop the software for use at the Imag Aquarium. Theses users should have full authority to make changes to software in accordance with the directives from the Managing Director. 
+
 # 2. References 
 # Business Management Requirements
 ## 3.1 Business Environment
