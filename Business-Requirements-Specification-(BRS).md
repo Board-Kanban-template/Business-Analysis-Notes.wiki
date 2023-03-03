@@ -33,7 +33,6 @@ Software Engineers :
 # 2. References 
 # Business Management Requirements
 ## 3.1 Business Environment
-## 3.2 Mission, Goals, and Objectives
 
 1. Internal Environment factors to be taken into consideration would include but is not limited to malicious actors. 
 * These actors could include disgruntled employees who may wish to change or delete water quality history. 
@@ -42,6 +41,13 @@ Software Engineers :
 2. External Factors – 
 * Hackers who seek to exploit and crash the website through unknown vulnerabilities.
 * Hackers who access a user’s account with a compromised password or an inactive account that has not been closed out. 
+## 3.2 Mission, Goals, and Objectives
+
+Mission statement - The IMAG mission is to use the lenses of history and science to help people understand and explore the rich culture and habitat of Southwest Florida through science, technology, engineering, and mathematics, history, culture, and art.
+Imag’s goal is to create a water chemistry dashboard (technology) to help people understand the science of water chemistry, aquatics, and the aquarium. 
+
+
+
 
 ## 3.3 Business Model 
 ## 3.4 Information Environment 
