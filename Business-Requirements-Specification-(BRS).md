@@ -34,6 +34,15 @@ Software Engineers :
 # Business Management Requirements
 ## 3.1 Business Environment
 ## 3.2 Mission, Goals, and Objectives
+
+1. Internal Environment factors to be taken into consideration would include but is not limited to malicious actors. 
+* These actors could include disgruntled employees who may wish to change or delete water quality history. 
+* Example – prior employees who still have access to the application and may seek to change, alter, or lockout users.
+* Volunteers who erroneously enter false information and may alter the historical water quality data. 
+2. External Factors – 
+* Hackers who seek to exploit and crash the website through unknown vulnerabilities.
+* Hackers who access a user’s account with a compromised password or an inactive account that has not been closed out. 
+
 ## 3.3 Business Model 
 ## 3.4 Information Environment 
 # 4. Business Operational Requirements 
