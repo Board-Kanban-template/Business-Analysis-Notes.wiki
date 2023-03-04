@@ -65,6 +65,28 @@
 
 ![Salt water test kt](https://user-images.githubusercontent.com/54378636/222917078-c78ba37e-6ea6-4008-8496-12347389e6db.jpg)
 
+* Figure 7 Wireframe Login page 
+
+![Wire Frame login](https://user-images.githubusercontent.com/54378636/222917445-723fbc25-a873-4680-b9d7-07c0df619a62.jpg)
+
+* Figure 8 Wireframe Homepage 
+
+![wireframe homepage](https://user-images.githubusercontent.com/54378636/222917471-7c247785-d6ea-4faa-8266-4a12487861bc.jpg)
+
+* Figure 9 Wireframe profile
+
+![wireframe profile page](https://user-images.githubusercontent.com/54378636/222917492-e97b4f33-08d0-4cad-86e6-6ee1c6bafbc0.jpg)
+
+* Figure 10 Wireframe logout
+
+![wireframe logout](https://user-images.githubusercontent.com/54378636/222917510-0d40c4ad-dfd2-457d-a6d0-6f4d89bb5a5c.jpg)
+
+
+
+
+
+
+
 
 ## list of tables
 # Definitions
