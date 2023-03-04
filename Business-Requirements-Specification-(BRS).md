@@ -41,6 +41,24 @@
 
 
 ## list of figures
+* Figure 1 tank chart
+![Tank Chart](https://user-images.githubusercontent.com/54378636/222916946-ccc4ba06-93f2-4a38-a7af-38fb93367891.jpg)
+* Figure 2 Fresh Water phosphate chart
+![Fresh water phosphate color card](https://user-images.githubusercontent.com/54378636/222917024-44473477-ba4b-42d2-acdb-118755ccc3ec.jpg)
+
+* Figure 3 Fresh Water parameter
+![Freshwater Parameters](https://user-images.githubusercontent.com/54378636/222917029-2aec44fb-f24f-49d6-9a58-69c33865bbb0.jpg)
+
+* Figure 4 Marine Parameter
+![Marine parameters](https://user-images.githubusercontent.com/54378636/222917034-2fb914a7-17d3-4b3c-9a8e-f38fba19ae10.jpg)
+
+* Figure 5 Freshwater test kit
+![Freshwater test kit](https://user-images.githubusercontent.com/54378636/222917040-b26d52c3-508c-4529-b110-63005da9503a.jpg)
+
+* Figure 6 Saltwater test kit 
+![Salt water test kt](https://user-images.githubusercontent.com/54378636/222917078-c78ba37e-6ea6-4008-8496-12347389e6db.jpg)
+
+
 ## list of tables
 # Definitions
 # References
