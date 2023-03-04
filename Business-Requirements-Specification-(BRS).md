@@ -89,6 +89,19 @@
 
 
 ## list of tables
+Fresh Water Table 
+
+![Freshwater test kit](https://user-images.githubusercontent.com/54378636/222917040-b26d52c3-508c-4529-b110-63005da9503a.jpg)
+
+Salt Water Table 
+
+![Salt water test kt](https://user-images.githubusercontent.com/54378636/222917078-c78ba37e-6ea6-4008-8496-12347389e6db.jpg)
+
+
+
 # Definitions
+
 # References
+Photos and Tables were taken directly at the Imaginarium History and science center by the business analyst Vladimir Petit-Homme and Tyler Macphee
 # Acronyms and abbreviation
+**Imag** - Imaginarium History and science center 
