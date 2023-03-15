@@ -42,12 +42,12 @@
 
 # 1.0 Introduction
 ## 1.1 Business Purpose
-**IMAG** is a nonprofit science & history museum, which is 30yrs old. Their main purpose and business objective is educate people to better understand science and history for the world. 
+**IMAG **is a nonprofit science & history museum, which is 30yrs old. Their main purpose and business objective is educate people to better understand science and history for the world. 
 * History provides context to events. 
 * Science provides background & information 
 
 ## 1.2 Business Scope
-The main domain the **IMAG** belongs to is _education_, with a strong focus in science & history. Some activities they are involved in are as follows:
+The main domain the **IMAG **belongs to is _education_, with a strong focus in science & history. Some activities they are involved in are as follows:
 * Animal care
 * Experimentation with scientific research & new ideas
 * Live demonstrations of new technology & animal shows
