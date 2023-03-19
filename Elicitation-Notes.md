@@ -26,9 +26,9 @@ Examples of potential stakeholders:
 ![image](https://user-images.githubusercontent.com/54378636/226213040-57680f39-87ee-4a0c-900d-8263eacad0bd.png)
 
 ## Sources
-- Goals -
-- Domain knowledge -
-- Stakeholders -
-- Business rules -
+- Goals -  Goals can sometime be vaguely formulated but it provides motivation for the creation of the software. 
+- Domain knowledge - Relates to the knowledge a software engineer will need to acquire or have to be able to create and work on the software. Elicited requirements must be set against domain knowledge to understand it. 
+- Stakeholders - Also known as process actors.  These include but are not limited users, customers, and regulators who have an interest and is affect by the outcome of the software. Therefore it is important to identify, represent, and manage the view points of many different stakeholders. 
+- Business rules - These identify some constraint of the business that the software engineer and business analyst must consider.
 - The operational environment -
 - The organizational environment -
