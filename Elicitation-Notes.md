@@ -10,5 +10,10 @@ General techniques for requirements elicitation
 
 
 ## Examples of Stakeholders
+- Users - 
+- Customers - 
+- Market analysts -
+- Regulators -
+- Software engineers- 
 ## Identifying stakeholders
 ## Sources
