@@ -26,4 +26,9 @@ Examples of potential stakeholders:
 ![image](https://user-images.githubusercontent.com/54378636/226213040-57680f39-87ee-4a0c-900d-8263eacad0bd.png)
 
 ## Sources
-
+- Goals -
+- Domain knowledge -
+- Stakeholders -
+- Business rules -
+- The operational environment -
+- The organizational environment -
