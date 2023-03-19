@@ -16,4 +16,14 @@ General techniques for requirements elicitation
 - Regulators - Typically governmental entities who have vested interest in public safety provide policies that an engineer must abide by.   
 - Software engineers- Individual have a vested interest in creating a functional software that is able to be use by customers and other stakeholders. 
 ## Identifying stakeholders
+Stakeholders are typically identified through there needs and relationship in relations to developing software. 
+- Primary Stakeholders - Are typically directly affected positively or negatively from creation and development of the software. 
+- Secondary Stakeholders - Typically these users are indirectly affected from the performance and creation to the software. 
+- Key Stakeholders - Can be either a primary or secondary stakeholder or neither a  primary or secondary stakeholder who is affect by the creation and performance of the software. 
+
+Examples of potential stakeholders: 
+
+![image](https://user-images.githubusercontent.com/54378636/226213040-57680f39-87ee-4a0c-900d-8263eacad0bd.png)
+
 ## Sources
+
