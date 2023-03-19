@@ -30,5 +30,5 @@ Examples of potential stakeholders:
 - Domain knowledge - Relates to the knowledge a software engineer will need to acquire or have to be able to create and work on the software. Elicited requirements must be set against domain knowledge to understand it. 
 - Stakeholders - Also known as process actors.  These include but are not limited users, customers, and regulators who have an interest and is affect by the outcome of the software. Therefore it is important to identify, represent, and manage the view points of many different stakeholders. 
 - Business rules - These identify some constraint of the business that the software engineer and business analyst must consider.
-- The operational environment -
-- The organizational environment -
+- The operational environment -  The requirements are generated based off of the environment in which the software is executed. These constraints can include timing and performance constraints. 
+- The organizational environment -  The software may be conditioned and influenced by the structure, culture, and/or politics of the organization. 
