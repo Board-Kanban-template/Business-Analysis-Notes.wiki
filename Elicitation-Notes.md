@@ -10,10 +10,10 @@ General techniques for requirements elicitation
 
 
 ## Examples of Stakeholders
-- Users - 
-- Customers - 
-- Market analysts -
-- Regulators -
-- Software engineers- 
+- Users - Comprises of people who will operate the software or be in daily contact with the software. 
+- Customers - Group of people who have commissioned the software or is part of the software's target market. 
+- Market analysts - This type of product is typically built for the mass market and doesn't have an individual person or entity who commissioned the product. 
+- Regulators - Typically governmental entities who have vested interest in public safety provide policies that an engineer must abide by.   
+- Software engineers- Individual have a vested interest in creating a functional software that is able to be use by customers and other stakeholders. 
 ## Identifying stakeholders
 ## Sources
