@@ -31,7 +31,7 @@ The list of questions that will be used to elicit user requirements include:
 -	What similar tools do people use?
 -	What are those tools’ relative strengths/weaknesses?
 -	What frustrations/ pain points do you experience with their current process?
--	What data do you currently collect (minerals, etc)? 
+-	What data do you currently collect (minerals, etc.)? 
 -	What tools do you use as part of your job?
 -	What steps do you currently follow to document data (talk to aquarist)?
 -	What is the research that has already been done?
@@ -44,12 +44,14 @@ The list of questions that will be used to elicit user requirements include:
 -	 can you explain why these steps are performed the way they are although it’s not proceduralized?
 -	 are these common practices that should be incorporated in this build ?
 -	can you highlight needs”, “wants” or “nice to haves” in your Business Requirements?-
--	what is expected delivery time for this build? Can we align on review and approvals at different phases to ensure we stay on track? (Duration for each alignment meeting, daily;weekly;biweekly;etc)
+-	what is expected delivery time for this build? Can we align on review and approvals at different phases to ensure we stay on track? (Duration for each alignment meeting, daily; weekly; biweekly; etc.)
 -	what are some future improvements and what are your timelines for these updates?
 -	who is required to successfully complete this execution? How many people and how many teams are involved with this task completion?
 -	can I see data input and output required to successfully complete the task? Where or from who is this data coming from? Is it manual or electronic?
--	what are some set parameters (calculated results, time restrictions, regulation specifications,etc) that are required to be met?
+-	what are some set parameters (calculated results, time restrictions, regulation specifications, etc.) that are required to be met?
 -	what are all the systems used in this task? Is there a need for some system interfaces throughout the process execution?
+
+
 
 
 
