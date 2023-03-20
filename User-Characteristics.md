@@ -8,4 +8,5 @@
 - Key Stakeholders- Other key stake holders of the project would include but is not limited to the other IMAG DIRECTORS and IMAG customers. These individuals are not the primary or secondary stake holders however, they would indirectly affected by the performance and functionality of the software.   
 
 ## User Characteristics
+The primary characteristics  the individuals who will use  the IMAG dashboard will be High School graduates who are educated in science, technology, engineering, and mathematics.  The users of the dashboard can come from a variety of backgrounds including those with physical disabilities.  Those disabilities can include but is not limited to individuals that are color blind or who may have limited vision. Individuals who are color blind or have limited vision will influence the web applications usability therefore the system should have accessibility options to aid users with visual disabilities 
 ## Elicitation Plan
