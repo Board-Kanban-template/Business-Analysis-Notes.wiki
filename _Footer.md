@@ -1,0 +1,1 @@
+https://github.com/Board-Kanban-template/Business-Analysis-Notes/wiki/User-Characteristics
