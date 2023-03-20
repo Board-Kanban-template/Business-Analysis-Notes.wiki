@@ -52,6 +52,6 @@ The list of questions that will be used to elicit user requirements include:
 -	what are all the systems used in this task? Is there a need for some system interfaces throughout the process execution?
 
 
-
+The initial plan to facilitate user stories will include gathering information of about the key stakeholders such as the end-users and customers. Furthermore, we will elicit requirements through avenues such virtual and in person interviews. Additionally, user stories will be written down in the role/ goal/ benefit format. Example- As a (role), I want (goal), so that (benefit). Finally, the user stories will be prioritized and refined based off of the importance to the stakeholder. 
 
 
