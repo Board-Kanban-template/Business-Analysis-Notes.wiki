@@ -32,4 +32,11 @@ The requirements engineering process supports the validity of behavioral require
 
 
 ## Product quality
+Based off the original objective for the IMAG dashboard the goal of the project was to allow  the Aquarist to input water chemistry information into an online dashboard. The importance of this project stems  from the need to monitor the health of the tanks as well as better educate IMAG on water education. Per the original requirements success of the project would involve: 
+- Data entry tool for staff that enables simple entries for data that is collected from their tests, be able to get analysis out (reporting tools)
+- This tool should show information that they enter, like a histogram
+- The dashboard (public component), something to show the guests
+- Audit trails of who did what
+Additionally, per the user requirements some pain points and frustrations revolved around entering and archiving the current data. While a nice to have would be a Graphically interface that visualizes data beyond just an exported report.  
+
 For alphas and betas, we’ve already demonstrated two versions of the software from a ‘look’ standpoint. This is when we decided to provide two identical app mockups, each with different color pallets & small css touches like rounded/unrounded corner & shadows. We did this to gather feedback on what felt more inviting, and more of an overall ‘productive’ feel (this happened to be the light-colored theme of course). 
